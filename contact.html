@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width, initial-scale=1.0">
+    <title>Application form</title>
+<style>
+    span{
+    color:red;
+    }
+    #menu
+    {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+    a{
+        text-decoration: none;
+        font-size: 20px;
+    }
+</style>
+</head>
+
+<body>
+    <nav id="menu"> 
+    <a href="home.html"   tittle="shopping"  target="_self" >home</a>
+    <a href="service.html"  title="application form" target="_parent">service</a>
+    <a href="about.html" target="_self">about</a>
+    <a href="index.html" target="_top">contact</a>
+    <a href="overviwe.html" target="_blank">overview</a>
+</nav>
+    <div class=".c">
+        <h3 style="text-align: center;"> Appointment requested form
+        </h3>
+        <hr>
+        <form action="task5.html">
+            <fieldset>
+                <h4 style="margin-top: -8px;">Full name:</h4>
+                
+
+
+                <label for="Full  name"> </label>
+                <p>
+                    <label for="first name">first name</label>
+                    <input type="text" required maxlength="10" placeholder="enter your first name">
+                    <label for="last name">last name</label>
+                    <input type="text" required maxlength="10" placeholder="enter your last name">  
+                </p>
+                <p>
+
+                    <label for="contact  number"> contact number:</label>
+                    <input type="tel" placeholder="enter your mobile number">
+                </p>
+                <p>
+                    <label for="email address">email address:</label>
+                    <input type="text">
+                </p>
+                <p>
+                    <label for="address">address:</label>
+                    <input type="text" maxlength="50">
+                </p>
+                <p>
+                    <label for="street address">street addresss:</label>
+                <input type="text"  maxlength="25">
+             </p>
+             <p>
+                <label for="">gender:</label>
+                <input type="radio" name="abc">male    
+                <input type="radio"  name="abc">female
+             </p>
+            <p>
+                <label for="">Doctore:</label>
+                <input type="checkbox">Gowrishanker
+                <input type="checkbox">keerthishanker
+            
+            </p>
+            <p>
+                <label for="">time schedule:</label>
+                <input type="date">
+                <input type="time">
+            </p>
+            <p>
+                <label for="">what service are you instead in?</label>
+                <textarea placeholder="type of your message hrer"></textarea>
+                <span>*</span>
+            </p>
+            <p>
+                <lable for="">would you like  to be notigied about promotional services?</lable>
+               <input type="radio" name="queen">yes
+               <input type="radio"  name="queen">no
+            </p>
+             <p>
+                <lable for="">time avaliable:</lable>
+            <select name="id=">
+                <option value="">--select--</option>
+                <option value="">morning</option>
+                <option value="">afternoon</option>
+                <option value="">night</option>
+            </select>
+            </p>
+            <p>
+                <button>submit</button>
+            </p>
+            </fieldset>
+
+        </form>
+    </div>
+
+</body>
+
+</html>
